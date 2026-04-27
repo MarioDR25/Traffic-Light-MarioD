@@ -1,11 +1,46 @@
-/* 
+html, body, #root {
+    width: 100vw;
+    height: 100vh;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+body {
+    background: rgb(128, 124, 124);
+}
 
-*/
+.semaforo {
+    width: 250px;
+    height: 700px;
+}
+
+
+.soporte-semaforo{
+    width: 40px;
+    height: 200px;
+    background: black;
+}
+
+.luz {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+
+.luz-encendida {
+    width: 150px;
+    height: 150px;
+    background-color: #ff0; /* Amarillo puro */
+    border-radius: 50%;
+    
+   
+    box-shadow: 
+        0 0 20px #ffffff23,          
+        0 0 30px rgb(243, 243, 183),          
+        0 0 60px rgb(243, 243, 183),          
+        0 0 100px #f0edce;       
+}
+
+
+.luz-apagada{
+     opacity: 0.3
+}
